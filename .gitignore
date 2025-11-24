@@ -1,3 +1,5 @@
 *.vfat
 *.bin
 vfat
+boot-success
+qcom-log
